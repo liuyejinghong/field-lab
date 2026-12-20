@@ -40,4 +40,4 @@ ln -s ~/field-lab/review-standard ~/.claude/skills/review-standard
 
 ## 许可证
 
-各工具分别以 MIT 许可证发布。
+各工具分别以 [MIT + NO CLAUDE License (MITNC-1.0)](./LICENSE) 许可证发布。
